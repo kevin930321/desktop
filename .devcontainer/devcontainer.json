@@ -1,0 +1,13 @@
+{
+    "name": "Ubuntu Desktop",
+    "image": "mcr.microsoft.com/devcontainers/base:jammy",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {
+            "version": "latest"
+        }
+    },
+    // 這個設定會讓 Codespace 啟動後自動轉發 6080 埠
+    "forwardPorts": [6080],
+    // 這裡可以設定啟動後要執行的指令，例如顯示歡迎訊息
+    "postCreateCommand": "echo 'Desktop environment is ready! Connect via Port 6080'"
+}
